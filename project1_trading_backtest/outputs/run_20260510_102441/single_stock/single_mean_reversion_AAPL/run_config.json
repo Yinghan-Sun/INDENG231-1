@@ -1,0 +1,15 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "single_mean_reversion_AAPL",
+    "min_history": 6,
+    "description": "Long the stock after a sufficiently negative short-term return.",
+    "params": {
+      "ticker": "AAPL",
+      "lookback": 5,
+      "threshold": -0.03
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

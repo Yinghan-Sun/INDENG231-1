@@ -1,0 +1,23 @@
+{
+  "new_strategy_trend_vol_filter": {
+    "lookback_fast": 20,
+    "lookback_slow": 90,
+    "top_k": 5,
+    "trend_window": 100,
+    "vol_window": 20,
+    "vol_quantile": 0.7,
+    "breadth_threshold": 0.4,
+    "weak_regime_exposure_cap": 0.5,
+    "max_position_cap": 0.1
+  },
+  "new_strategy_cs_momentum_risk_control": {
+    "lookback_fast": 20,
+    "lookback_slow": 90,
+    "top_k": 5,
+    "trend_window": 200,
+    "vol_window": 20,
+    "breadth_threshold": 0.5,
+    "weak_regime_exposure_cap": 0.5,
+    "max_position_cap": 0.1
+  }
+}

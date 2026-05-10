@@ -1,0 +1,67 @@
+{
+  "data_path": "data/nasdaq100_daily_5y.csv",
+  "single_stock_ticker": "MSFT",
+  "initial_cash": 1000000,
+  "transaction_cost_bps": 0.0,
+  "single_stock_params": {
+    "momentum_lookback": 20,
+    "momentum_threshold": 0.0,
+    "mean_reversion_lookback": 5,
+    "mean_reversion_threshold": -0.03,
+    "sma_short_window": 20,
+    "sma_long_window": 50,
+    "bollinger_window": 20,
+    "bollinger_num_std": 2.0,
+    "breakout_lookback": 20
+  },
+  "portfolio_params": {
+    "inverse_vol_window": 20,
+    "benchmark1_short_window": 20,
+    "benchmark1_long_window": 50,
+    "benchmark2_lookback": 30,
+    "benchmark2_top_k": 10,
+    "new1_lookback_fast": 20,
+    "new1_lookback_slow": 90,
+    "new1_top_k": 5,
+    "new1_trend_window": 150,
+    "new1_vol_window": 20,
+    "new1_vol_quantile": 0.7,
+    "new1_breadth_threshold": 0.5,
+    "new1_weak_regime_exposure_cap": 0.5,
+    "new1_max_position_cap": 0.15,
+    "new2_lookback_fast": 20,
+    "new2_lookback_slow": 90,
+    "new2_top_k": 5,
+    "new2_vol_window": 20,
+    "new2_trend_window": 100,
+    "new2_breadth_threshold": 0.5,
+    "new2_weak_regime_exposure_cap": 0.5,
+    "new2_max_position_cap": 0.15
+  },
+  "custom_strategy_search": {
+    "enabled": true,
+    "train_fraction": 0.6,
+    "selection_metric": "selection_score",
+    "trend_vol_filter": {
+      "lookback_fast": [20],
+      "lookback_slow": [60, 90],
+      "top_k": [5, 8, 10],
+      "trend_window": [100, 150, 200],
+      "vol_window": [20, 40],
+      "vol_quantile": [0.7],
+      "breadth_threshold": [0.4, 0.5],
+      "weak_regime_exposure_cap": [0.3, 0.5],
+      "max_position_cap": [0.10, 0.15]
+    },
+    "cs_momentum_risk_control": {
+      "lookback_fast": [20],
+      "lookback_slow": [60, 90],
+      "top_k": [5, 8, 10],
+      "trend_window": [100, 150, 200],
+      "vol_window": [20, 40],
+      "breadth_threshold": [0.4, 0.5],
+      "weak_regime_exposure_cap": [0.3, 0.5],
+      "max_position_cap": [0.10, 0.15]
+    }
+  }
+}

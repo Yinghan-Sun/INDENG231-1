@@ -1,0 +1,15 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "benchmark1_sma_equal_weight",
+    "min_history": 50,
+    "description": "Benchmark 1: select stocks with short SMA above long SMA.",
+    "params": {
+      "short_window": 20,
+      "long_window": 50,
+      "portfolio_constructor": "equal_weight"
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

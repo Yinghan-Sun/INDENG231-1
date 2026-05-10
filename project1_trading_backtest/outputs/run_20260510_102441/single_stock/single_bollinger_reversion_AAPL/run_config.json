@@ -1,0 +1,15 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "single_bollinger_reversion_AAPL",
+    "min_history": 20,
+    "description": "Long the stock when price falls below the lower Bollinger band.",
+    "params": {
+      "ticker": "AAPL",
+      "window": 20,
+      "num_std": 2.0
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

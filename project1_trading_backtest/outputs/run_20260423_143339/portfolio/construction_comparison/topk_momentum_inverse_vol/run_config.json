@@ -1,0 +1,15 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "topk_momentum_inverse_vol",
+    "min_history": 31,
+    "description": "Benchmark 2: select top-K trailing return stocks.",
+    "params": {
+      "lookback": 30,
+      "top_k": 10,
+      "portfolio_constructor": "inverse_vol"
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

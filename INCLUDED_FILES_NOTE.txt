@@ -1,0 +1,11 @@
+SUBMIT_project1_code inclusion note
+
+Included:
+- run_project1.py: root-level wrapper for running Project 1 from this submission folder.
+- project1_trading_backtest/main.py: canonical Project 1 experiment driver.
+- project1_trading_backtest/src/: backtesting engine, metrics, plotting, portfolio construction, and strategy implementations.
+- project1_trading_backtest/configs/: default runtime configuration.
+- project1_trading_backtest/data/: Nasdaq-100 daily CSV needed for reproducible runs.
+- project1_trading_backtest/requirements.txt: Python dependencies.
+- project1_trading_backtest/README.md: run instructions for the codebase.
+- project1_trading_backtest/outputs/run_20260423_143339/: final reference output evidence, limited to CSV, JSON, and PNG artifacts.

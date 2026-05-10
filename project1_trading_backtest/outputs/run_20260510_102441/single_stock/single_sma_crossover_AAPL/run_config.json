@@ -1,0 +1,15 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "single_sma_crossover_AAPL",
+    "min_history": 50,
+    "description": "Long the stock when short SMA is above long SMA.",
+    "params": {
+      "ticker": "AAPL",
+      "short_window": 20,
+      "long_window": 50
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

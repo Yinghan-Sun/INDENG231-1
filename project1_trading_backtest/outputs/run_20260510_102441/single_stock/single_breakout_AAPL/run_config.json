@@ -1,0 +1,14 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "single_breakout_AAPL",
+    "min_history": 21,
+    "description": "Long the stock when today's close breaks above the prior lookback high.",
+    "params": {
+      "ticker": "AAPL",
+      "lookback": 20
+    },
+    "max_weight_per_asset": 1.0
+  }
+}

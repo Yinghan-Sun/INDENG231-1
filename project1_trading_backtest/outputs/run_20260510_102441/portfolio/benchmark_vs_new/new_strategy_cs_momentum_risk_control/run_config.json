@@ -1,0 +1,21 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "new_strategy_cs_momentum_risk_control",
+    "min_history": 200,
+    "description": "New strategy 2: risk-adjusted dual-horizon cross-sectional momentum with long-trend and market-regime filters, inverse-volatility sizing, a position cap, and defensive cash.",
+    "params": {
+      "lookback_fast": 20,
+      "lookback_slow": 90,
+      "top_k": 5,
+      "vol_window": 20,
+      "trend_window": 200,
+      "breadth_threshold": 0.5,
+      "weak_regime_exposure_cap": 0.5,
+      "max_position_cap": 0.1,
+      "portfolio_constructor": "inverse_vol"
+    },
+    "max_weight_per_asset": 0.1
+  }
+}

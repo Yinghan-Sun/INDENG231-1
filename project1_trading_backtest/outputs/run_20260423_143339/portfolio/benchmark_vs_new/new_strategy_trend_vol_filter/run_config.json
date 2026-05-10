@@ -1,0 +1,22 @@
+{
+  "initial_cash": 1000000.0,
+  "transaction_cost_bps": 0.0,
+  "strategy": {
+    "name": "new_strategy_trend_vol_filter",
+    "min_history": 100,
+    "description": "New strategy 1: dual-horizon momentum with long-trend and market-regime filters, plus a cross-sectional volatility screen, inverse-volatility sizing, a position cap, and defensive cash in weak regimes.",
+    "params": {
+      "lookback_fast": 20,
+      "lookback_slow": 90,
+      "top_k": 5,
+      "trend_window": 100,
+      "vol_window": 20,
+      "vol_quantile": 0.7,
+      "breadth_threshold": 0.4,
+      "weak_regime_exposure_cap": 0.5,
+      "max_position_cap": 0.1,
+      "portfolio_constructor": "inverse_vol"
+    },
+    "max_weight_per_asset": 0.1
+  }
+}
